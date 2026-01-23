@@ -16,7 +16,7 @@
 <section id="faq" class="section-pad bg-secondary">
 	<div class="page-container space-y-10">
 		<h2 class="section-title text-center">Frequently asked questions</h2>
-		<Accordion type="single" collapsible class="rounded-2xl border border-border bg-card px-6">
+		<Accordion type="single" class="rounded-2xl border border-border bg-card px-6">
 			{#each faqs as faq, index}
 				<AccordionItem value={`faq-${index}`}>
 					<AccordionTrigger class="text-base font-semibold text-foreground">

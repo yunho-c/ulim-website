@@ -5,10 +5,10 @@
 			<p class="text-sm text-foreground/60">Premium audiobooks from your own library.</p>
 		</div>
 		<div class="flex flex-wrap gap-4 text-sm font-medium text-foreground/70">
-			<a href="#" class="hover:text-foreground">Privacy</a>
-			<a href="#" class="hover:text-foreground">Terms</a>
-			<a href="#" class="hover:text-foreground">Support</a>
-			<a href="#" class="hover:text-foreground">Contact</a>
+			<a href="/privacy" class="hover:text-foreground">Privacy</a>
+			<a href="/terms" class="hover:text-foreground">Terms</a>
+			<a href="/support" class="hover:text-foreground">Support</a>
+			<a href="/contact" class="hover:text-foreground">Contact</a>
 		</div>
 	</div>
 </footer>

@@ -32,7 +32,7 @@
 	}`}
 >
 	<div class="page-container flex items-center justify-between">
-		<a href="#" class="group flex items-center gap-2">
+		<a href="#hero" class="group flex items-center gap-2">
 			<div
 				class="relative flex h-8 w-8 items-center justify-center rounded-lg bg-ink-900 text-paper-50 transition-colors group-hover:bg-clay-500"
 			>
@@ -53,7 +53,7 @@
 		</nav>
 
 		<div class="hidden items-center gap-4 md:flex">
-			<a href="#" class="text-sm font-semibold text-ink-900 hover:text-clay-500">
+			<a href="#pricing" class="text-sm font-semibold text-ink-900 hover:text-clay-500">
 				Sign In
 			</a>
 			<Button
