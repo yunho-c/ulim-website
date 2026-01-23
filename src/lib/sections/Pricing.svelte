@@ -1,4 +1,7 @@
 <script lang="ts">
+	import { Button } from '$lib/components/ui/button';
+	import { Card, CardContent, CardHeader, CardTitle } from '$lib/components/ui/card';
+
 	const tiers = [
 		{ name: 'Basic', price: '$0', desc: 'Perfect for casual listeners.' },
 		{ name: 'Pro', price: '$9.99/mo', desc: 'Unlimited books and premium voices.' },
@@ -9,19 +12,23 @@
 <section id="pricing" class="section-pad bg-secondary">
 	<div class="page-container space-y-10">
 		<div class="text-center space-y-3">
-			<h2 class="font-serif text-3xl font-medium text-foreground md:text-4xl">Simple pricing.</h2>
-			<p class="text-base text-foreground/70">Start free, upgrade for the full experience.</p>
+			<h2 class="section-title">Simple pricing.</h2>
+			<p class="section-lead">Start free, upgrade for the full experience.</p>
 		</div>
 		<div class="grid gap-6 md:grid-cols-3">
 			{#each tiers as tier}
-				<div class="rounded-3xl border border-border bg-card p-6 text-card-foreground shadow-sm">
-					<h3 class="text-lg font-semibold text-foreground">{tier.name}</h3>
-					<p class="mt-2 font-serif text-3xl text-foreground">{tier.price}</p>
-					<p class="mt-3 text-sm text-foreground/70">{tier.desc}</p>
-					<button class="mt-6 w-full rounded-xl border border-border px-4 py-2 text-sm font-semibold text-foreground">
-						Choose {tier.name}
-					</button>
-				</div>
+				<Card class="rounded-3xl border-border">
+					<CardHeader>
+						<CardTitle class="text-lg text-foreground">{tier.name}</CardTitle>
+					</CardHeader>
+					<CardContent class="space-y-4">
+						<p class="font-serif text-3xl text-foreground">{tier.price}</p>
+						<p class="text-sm text-foreground/70">{tier.desc}</p>
+						<Button variant="outline" class="w-full rounded-xl">
+							Choose {tier.name}
+						</Button>
+					</CardContent>
+				</Card>
 			{/each}
 		</div>
 	</div>
