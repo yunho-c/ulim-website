@@ -6,7 +6,6 @@
 	import Header from '$lib/sections/Header.svelte';
 	import Hero from '$lib/sections/Hero.svelte';
 	import HowItWorks from '$lib/sections/HowItWorks.svelte';
-	import Pricing from '$lib/sections/Pricing.svelte';
 	import ReaderShowcase from '$lib/sections/ReaderShowcase.svelte';
 	import Testimonials from '$lib/sections/Testimonials.svelte';
 	import VoiceDemo from '$lib/sections/VoiceDemo.svelte';
@@ -20,7 +19,6 @@
 	<HowItWorks />
 	<ReaderShowcase />
 	<Features />
-	<Pricing />
 	<Testimonials />
 	<FAQ />
 	<FinalCTA />
