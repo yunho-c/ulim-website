@@ -1,0 +1,6 @@
+[submodule "reference/audiobookify-website-mockup-1"]
+	path = reference/audiobookify-website-mockup-1
+	url = https://github.com/yunho-c/audiobookify-website-mockup-1
+[submodule "reference/audiobookify-website-mockup-2"]
+	path = reference/audiobookify-website-mockup-2
+	url = https://github.com/yunho-c/audiobookify-website-mockup-2
